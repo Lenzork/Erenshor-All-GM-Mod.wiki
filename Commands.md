@@ -1,17 +1,5 @@
 # Commands
 
-## /allitem
-Shows a list of all items and their locations.
-This command is useful for developers to track and manage all items in the game, including their current placements within the game world.
-
-## /additem <index>
-Adds an item to the inventory based on the specified index.
-Use this command to quickly add any item to your inventory by specifying its index number.
-
-## /cheater <num>
-Sets a debug kit for the player.
-This command provides the player with a set of debug tools or items that are typically used for testing and development purposes.
-
 ## /hpscale <value>
 Sets the HP scaling factor for NPCs, active when changing zones.
 Adjust the health points scaling factor for non-player characters (NPCs) to test how changes in zones affect NPC health.
